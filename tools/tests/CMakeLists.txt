@@ -1,3 +1,5 @@
+cmake_minimum_required(VERSION 3.10)
+
 project(tests)
 
 add_executable(tests tests.cpp main.cpp  ../../quadraticinteger_alvinfractions.cpp ../../quadraticinteger_alvin.cpp ../../rcyclotomic7integer_alvin.cpp ../../quadraticinteger.cpp ../../quadraticinteger_big.cpp ../../alvinfraction.cpp ../../rationalinteger_alvinfractions.cpp ../../rcyclotomic7integer_alvinfractions.cpp ../../alvinfractions.cpp ../../rationalinteger_alvin.cpp ../../rationalinteger.cpp ../../rcyclotomic7integer.cpp ../../rcyclotomic7integer_constants.cpp ../../algebraicinteger.cpp  ../../CoxIter/lib/math_tools.cpp ../../alvin.cpp ../../CoxIter/lib/numbers/number_template.cpp ../../CoxIter/lib/numbers/mpz_rational.cpp ../../CoxIter/lib/string.cpp  ../../CoxIter/lib/regexp.cpp ../../CoxIter/lib/polynomials.cpp  ../../CoxIter/graphs.product.set.cpp ../../CoxIter/graphs.product.cpp ../../CoxIter/graphs.list.n.cpp ../../CoxIter/graphs.list.iterator.cpp ../../CoxIter/graphs.list.cpp ../../CoxIter/graph.cpp ../../CoxIter/coxiter.cpp ../../CoxIter/arithmeticity.cpp)
