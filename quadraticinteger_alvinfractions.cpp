@@ -64,7 +64,7 @@ void QuadraticInteger_VFs::computeNextAlVinFractions() {
         ;
         iTemp = iSQRTi4MinEpsilon - y - iSqrtY2d - 1;
 
-        iXMin = (iTemp % 2) ? iTemp / 2 + 1 : iTemp / 2;
+        iXMin = (iTemp >= 0) ? (iTemp + 1) / 2 : -((-iTemp) / 2); // ceil
         iXMax = iSQRTMaxEpsilon + 1 - (y + iSqrtY2d) / 2;
 
         for (x = iXMin; x <= iXMax; x++) {
@@ -113,7 +113,7 @@ void QuadraticInteger_VFs::computeNextAlVinFractions() {
       iTemp =
           QuadraticInteger::iSQRT_quotient(qiMinEpsilon, QuadraticInteger(1)) -
           iSQRTsupConjEpsilonMinConjAlpha0;
-      iXMin = (iTemp % 2) ? iTemp / 2 + 1 : iTemp / 2; // ceil
+      iXMin = (iTemp >= 0) ? (iTemp + 1) / 2 : -((-iTemp) / 2); // ceil
       iXMax = (QuadraticInteger::iSQRTsup_quotient(qiMaxEpsilon,
                                                    QuadraticInteger(1)) +
                iSQRTsupConjEpsilonMinConjAlpha0) /
