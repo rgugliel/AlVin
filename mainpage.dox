@@ -68,7 +68,7 @@ cd ..
 
 tar -xf gaol-4.2.0.tar.gz
 cd gaol-4.2.0/
-./configure -q --disable-verbose-mode --with-mathlib=crlibm
+./configure -q --disable-verbose-mode --with-mathlib=crlibm CXXFLAGS="-std=c++14"
 sudo make install
 cd ..
 
