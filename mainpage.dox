@@ -165,8 +165,8 @@ You can either download the libraries separately or use the versions given with 
 \code
 cd AlVin/lib/
 
-tar -xf igraph-0.7.1.tar.gz
-cd igraph-0.7.1/
+tar -xf igraph-0.9.10.tar.gz
+cd igraph-0.9.10/
 ./configure
 make
 sudo make install
