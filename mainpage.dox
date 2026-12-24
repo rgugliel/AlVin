@@ -176,7 +176,7 @@ tar -xf eigen-eigen-*.tar.bz2
 cd eigen-eigen-*/
 mkdir build
 cd build
-cmake ../
+cmake ../ -DCMAKE_POLICY_VERSION_MINIMUM=3.5
 sudo make install
 cd ../../
 
