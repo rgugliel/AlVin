@@ -68,7 +68,7 @@ cd ..
 
 tar -xf gaol-4.2.0.tar.gz
 cd gaol-4.2.0/
-./configure -q --disable-verbose-mode --with-mathlib=crlibm
+./configure -q --disable-verbose-mode --with-mathlib=crlibm CXXFLAGS="-std=c++14"
 sudo make install
 cd ..
 
@@ -165,8 +165,8 @@ You can either download the libraries separately or use the versions given with 
 \code
 cd AlVin/lib/
 
-tar -xf igraph-0.7.1.tar.gz
-cd igraph-0.7.1/
+tar -xf igraph-0.9.10.tar.gz
+cd igraph-0.9.10/
 ./configure
 make
 sudo make install
@@ -176,7 +176,7 @@ tar -xf eigen-eigen-*.tar.bz2
 cd eigen-eigen-*/
 mkdir build
 cd build
-cmake ../
+cmake ../ -DCMAKE_POLICY_VERSION_MINIMUM=3.5
 sudo make install
 cd ../../
 

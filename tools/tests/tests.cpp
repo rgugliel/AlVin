@@ -13,7 +13,11 @@ void Tests::test_AlVin() {
       cout << "Run test with quadratic form: <";
       for(unsigned int i(0); i < vt.aiQF.size(); i++)
         cout << (i ? ", ": "") << *vt.aiQF[i];
-      cout << "> ; expected number of vectors: " << vt.iVectorsCount << endl;
+      cout << "> ";
+
+      if(vt.iVectorsCount)
+        cout << "; limit computation to " << vt.iVectorsCount << " vectors";
+      cout << endl;
 
       if (vt.strField == "Rational") {
         vector<int> iQF;
