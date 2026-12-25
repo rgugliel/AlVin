@@ -1,0 +1,9 @@
+<map id="RCyclotomic7Integer_AlVin" name="RCyclotomic7Integer_AlVin">
+<area shape="rect" id="Node000001" title="AlVin for RC7." alt="" coords="5,284,163,328"/>
+<area shape="rect" id="Node000002" href="$class_al_vin.html" title="Main class for AlVin." alt="" coords="56,207,112,234"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="86,248,87,284,81,282,82,252"/>
+<area shape="rect" id="Node000003" href="$class_al_vin_fractions.html" title="This class represents a set of possible fractions x_0^2 / (e,e) We generate series of the type: (x0 +..." alt="" coords="27,106,141,134"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="85,147,87,206,81,206,83,152"/>
+<area shape="rect" id="Node000004" href="$class_algebraic_integer.html" title="Parent class for rational, quadratic and rc7 integers." alt="" coords="20,5,148,33"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="85,46,87,106,81,105,83,51"/>
+</map>

@@ -1,0 +1,9 @@
+<map id="QuadraticInteger_AlVin" name="QuadraticInteger_AlVin">
+<area shape="rect" id="Node000001" title="AlVin for quadratic integers." alt="" coords="5,284,177,311"/>
+<area shape="rect" id="Node000002" href="$class_al_vin.html" title="Main class for AlVin." alt="" coords="63,207,119,234"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="93,248,93,284,89,282,89,252"/>
+<area shape="rect" id="Node000003" href="$class_al_vin_fractions.html" title="This class represents a set of possible fractions x_0^2 / (e,e) We generate series of the type: (x0 +..." alt="" coords="34,106,148,134"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="92,147,94,207,88,206,90,152"/>
+<area shape="rect" id="Node000004" href="$class_algebraic_integer.html" title="Parent class for rational, quadratic and rc7 integers." alt="" coords="27,5,155,33"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="92,46,94,106,88,105,90,51"/>
+</map>

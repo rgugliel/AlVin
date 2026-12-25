@@ -1,0 +1,13 @@
+<map id="rationalinteger.h" name="rationalinteger.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="111,5,239,33"/>
+<area shape="rect" id="Node000002" href="$rationalinteger__alvin_8h.html" title=" " alt="" coords="5,157,174,184"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="102,41,75,58,52,82,47,101,53,120,64,139,78,156,73,157,60,142,48,122,42,101,47,80,72,54,105,37"/>
+<area shape="rect" id="Node000004" href="$rationalinteger__alvinfractions_8h.html" title=" " alt="" coords="62,81,288,109"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="176,46,177,81,172,80,174,51"/>
+<area shape="rect" id="Node000005" href="$rationalinteger__infinitensymetries_8h.html" title=" " alt="" coords="198,157,453,184"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="237,36,273,54,302,79,314,98,322,119,327,157,323,155,316,121,309,101,298,83,270,58,238,41"/>
+<area shape="rect" id="Node000003" href="$app_8h.html" title=" " alt="" coords="178,232,236,260"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="124,190,189,231,183,233,122,195"/>
+<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="146,121,106,158,103,154,150,117"/>
+<area shape="poly" id="edge6_Node000005_Node000003" title=" " alt="" coords="294,192,229,234,227,229,289,193"/>
+</map>

@@ -31,10 +31,10 @@ This page is divided into the following sections:
 - \subpage main_compilation_win_cygwin
 - \subpage main_compilation_osx
 
-\section main_compilation_gnu Compilation with GNU/Linux
+\page main_compilation_gnu Compilation with GNU/Linux
 The following steps were tested on Ubuntu, Linux Mint and Fedora. With other distributions the commands may vary slightly.
 
-\subsection main_compilation_gnu_gen Preliminaries
+\section main_compilation_gnu_gen Preliminaries
 First, install everything you will need to compile the program. 
 
 You will need g++ and cmake to compile AlVin and CoxIter. The libraries graphviz, pcre and pari are needed for CoxIter and libxml2 is an additional library needed by AlVin. 
@@ -72,15 +72,15 @@ cd gaol-4.2.0/
 sudo make install
 cd ..
 
-tar -xf igraph-0.7.1.tar.gz
-cd igraph-0.7.1/
+tar -xf igraph-0.9.10.tar.gz
+cd igraph-0.9.10/
 ./configure
 make
 sudo make install
 cd ..
 
 tar -xf eigen-eigen-*.tar.bz2
-cd eigen-eigen-*/
+cd eigen-eigen-*
 mkdir build
 cd build
 cmake ../
@@ -89,7 +89,7 @@ cd ../../
 
 rm -rf gaol-4.2.0/
 rm -rf crlibm/
-rm -rf igraph-0.7.1/
+rm -rf igraph-0.9.10/
 sudo rm -rf eigen-eigen-*/
 cd ../../
 \endcode
@@ -101,24 +101,24 @@ cmake ../
 make
 \endcode
 
-\subsection main_compilation_gnu_compile Compilation
+\section main_compilation_gnu_compile Compilation
 With a shell, go to the directory where you want to install %AlVin and type the following: 
 \code
 cd AlVin/build
 cmake ../
 make
 \endcode
-The compilation should be done withour error or warning. Now, %AlVin is usable.
+The compilation should be done without error or warning. Now, %AlVin is usable.
 
 Remark: If you don't have Git, you can simply download %AlVin and CoxIter here: <a href="https://github.com/rgugliel/CoxIter/archive/master.zip">https://github.com/rgugliel/CoxIter/archive/master.zip</a> and <a href="https://github.com/rgugliel/AlVin/archive/master.zip">https://github.com/rgugliel/AlVin/archive/master.zip</a>
 
-\subsection main_compilation_gnu_troubleshooting Troubleshooting
+\section main_compilation_gnu_troubleshooting Troubleshooting
 If one of the library (PCRE, PARI/GP) is installed but is not found, try to run the following command:
 \code
 sudo ldconfig
 \endcode
 
-\subsection main_compilation_gnu_advanced Advanced information
+\section main_compilation_gnu_advanced Advanced information
 If you want to manually install PCRE, you can do as follows:
 Get the latest 8.x version on <a href="http://www.pcre.org/" target="_blank">the officiel website</a> or use version 8.39 (do not use PCRE2). To do that, type the following commands in a shell:
 \code
@@ -136,7 +136,7 @@ rm -rf pcre-8.39
 rm pcre-8.39.tar.gz
 \endcode
 
-\section main_compilation_osx Compilation on OSX
+\page main_compilation_osx Compilation on OSX
 First, open a terminal and enter the following command to install the prerequisites:
 \code
 xcode-select --install
@@ -173,14 +173,14 @@ sudo make install
 cd ..
 
 tar -xf eigen-eigen-*.tar.bz2
-cd eigen-eigen-*/
+cd eigen-eigen-*
 mkdir build
 cd build
 cmake ../ -DCMAKE_POLICY_VERSION_MINIMUM=3.5
 sudo make install
 cd ../../
 
-rm -rf igraph-0.7.1/
+rm -rf igraph-0.9.10/
 sudo rm -rf eigen-eigen-*/
 cd ../../
 \endcode
@@ -192,7 +192,7 @@ cmake ../
 make
 \endcode
 
-\section main_compilation_win_cygwin Compilation on Windows with CygWin
+\page main_compilation_win_cygwin Compilation on Windows with CygWin
 First, we need to download CygWin: <a href="https://cygwin.com/install.html">https://cygwin.com/install.html</a>
 
 Then, we need to install CygWin together with the following packages:
@@ -206,7 +206,7 @@ Then, we need to install CygWin together with the following packages:
 We will suppose that CygWin was installed in "c:/cygwin/". You can choose any path you want but be sure not to include any space.
 
 Once this is done, download PARI (<a href="http://pari.math.u-bordeaux.fr/">http://pari.math.u-bordeaux.fr/</a>) into your CygWin folder (c:/cygwin/home/YOURNAME/) and extract it.
-Then, to install PARI, open the CgyWin terminal, and type the following:
+Then, to install PARI, open the CygWin terminal, and type the following:
 \code
 cd pari*
 ./configure
@@ -228,22 +228,22 @@ You can either download the libraries separately or use the versions given with 
 \code
 cd AlVin/lib/
 
-tar -xf igraph-0.7.1.tar.gz
-cd igraph-0.7.1/
+tar -xf igraph-0.9.10.tar.gz
+cd igraph-0.9.10/
 ./configure
 make
 make install
 cd ..
 
 tar -xf eigen-eigen-*.tar.bz2
-cd eigen-eigen-*/
+cd eigen-eigen-*
 mkdir build
 cd build
 cmake ../
 make install
 cd ../../
 
-rm -rf igraph-0.7.1/
+rm -rf igraph-0.9.10/
 rm -rf eigen-eigen-*/
 cd ../../
 \endcode

@@ -1,0 +1,32 @@
+<map id="rcyclotomic7integer_constants.h" name="rcyclotomic7integer_constants.h">
+<area shape="rect" id="Node000001" title="Some decompositions of rational primes into RC7." alt="" coords="140,5,291,50"/>
+<area shape="rect" id="Node000002" href="$rcyclotomic7integer_8h.html" title=" " alt="" coords="253,98,415,126"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="239,48,298,89,293,90,238,53"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="5,174,90,201"/>
+<area shape="poly" id="edge15_Node000001_Node000003" title=" " alt="" coords="193,53,74,165,71,161,192,48"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="114,174,208,201"/>
+<area shape="poly" id="edge16_Node000001_Node000004" title=" " alt="" coords="210,49,173,160,168,158,206,52"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="232,174,282,201"/>
+<area shape="poly" id="edge17_Node000001_Node000006" title=" " alt="" coords="222,48,243,125,252,159,247,158,238,126,220,53"/>
+<area shape="poly" id="edge14_Node000002_Node000001" title=" " alt="" coords="319,98,267,61,268,56,325,97"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="282,129,105,174,104,169,283,124"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="301,127,206,170,204,165,306,125"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="386,174,464,201"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="351,124,400,164,394,163,350,129"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="323,125,283,165,280,161,318,128"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="488,174,575,201"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="370,124,485,168,480,168,369,129"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="566,249,625,277"/>
+<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="416,120,518,139,562,154,589,172,598,186,603,203,603,236,599,233,598,203,593,188,586,176,559,158,517,144,416,125"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="306,174,362,201"/>
+<area shape="poly" id="edge8_Node000002_Node000009" title=" " alt="" coords="336,124,336,159,332,157,333,128"/>
+<area shape="rect" id="Node000010" href="$algebraicinteger_8h.html" title=" " alt="" coords="668,174,806,201"/>
+<area shape="poly" id="edge9_Node000002_Node000010" title=" " alt="" coords="407,124,655,170,650,172,406,129"/>
+<area shape="poly" id="edge11_Node000010_Node000008" title=" " alt="" coords="714,201,635,244,633,239,709,203"/>
+<area shape="rect" id="Node000011" title=" " alt="" coords="849,249,928,277"/>
+<area shape="poly" id="edge10_Node000010_Node000011" title=" " alt="" coords="765,199,851,243,846,242,763,204"/>
+<area shape="rect" id="Node000012" title=" " alt="" coords="952,249,1015,277"/>
+<area shape="poly" id="edge12_Node000010_Node000012" title=" " alt="" coords="781,199,940,248,935,248,781,205"/>
+<area shape="rect" id="Node000013" title=" " alt="" coords="648,249,826,277"/>
+<area shape="poly" id="edge13_Node000010_Node000013" title=" " alt="" coords="739,200,739,235,735,232,735,204"/>
+</map>

@@ -1,0 +1,39 @@
+<map id="notreflective.h" name="notreflective.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="547,5,662,33"/>
+<area shape="rect" id="Node000002" href="$alvin_8h.html" title=" " alt="" coords="572,81,638,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="606,31,607,67,602,64,603,36"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="5,157,90,184"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="569,101,376,123,109,159,107,159,103,155,108,154,375,118,574,98"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="215,232,277,260"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="569,104,489,125,391,159,330,192,278,225,275,221,327,187,389,154,487,120,574,101"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="274,384,354,411"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="569,100,401,120,311,137,275,147,249,159,219,180,198,202,189,227,194,259,212,293,235,324,287,374,281,374,232,328,207,296,189,261,183,227,194,199,216,175,246,154,273,142,309,132,400,115,574,97"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="693,157,762,184"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="627,107,695,148,690,148,626,112"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="480,384,543,411"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="603,108,534,336,522,371,519,367,529,335,599,110"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="786,157,837,184"/>
+<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="638,105,775,155,769,156,638,111"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="861,157,938,184"/>
+<area shape="poly" id="edge8_Node000002_Node000009" title=" " alt="" coords="638,102,849,155,844,157,638,107"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="962,157,1090,184"/>
+<area shape="poly" id="edge9_Node000002_Node000010" title=" " alt="" coords="638,99,949,154,944,156,638,105"/>
+<area shape="rect" id="Node000011" title=" " alt="" coords="567,384,744,411"/>
+<area shape="poly" id="edge10_Node000002_Node000011" title=" " alt="" coords="611,107,626,156,646,274,656,370,651,367,641,274,621,157,608,111"/>
+<area shape="rect" id="Node000012" href="$algebraicinteger_8h.html" title=" " alt="" coords="356,308,494,336"/>
+<area shape="poly" id="edge11_Node000002_Node000012" title=" " alt="" coords="569,101,464,121,398,138,332,159,258,184,230,202,206,234,200,252,203,267,214,280,232,291,283,306,343,316,337,317,282,311,230,296,211,284,198,270,194,252,201,231,227,198,256,180,331,154,396,132,463,116,574,99"/>
+<area shape="rect" id="Node000014" href="$alvinfractions_8h.html" title=" " alt="" coords="402,157,525,184"/>
+<area shape="poly" id="edge16_Node000002_Node000014" title=" " alt="" coords="577,110,503,152,501,147,582,108"/>
+<area shape="poly" id="edge12_Node000012_Node000005" title=" " alt="" coords="408,335,347,378,345,373,402,337"/>
+<area shape="poly" id="edge14_Node000012_Node000007" title=" " alt="" coords="441,334,487,374,482,373,439,339"/>
+<area shape="poly" id="edge15_Node000012_Node000011" title=" " alt="" coords="466,334,602,378,597,379,466,339"/>
+<area shape="rect" id="Node000013" title=" " alt="" coords="396,384,454,411"/>
+<area shape="poly" id="edge13_Node000012_Node000013" title=" " alt="" coords="427,334,427,370,423,366,423,338"/>
+<area shape="poly" id="edge17_Node000014_Node000004" title=" " alt="" coords="422,186,293,232,291,227,427,184"/>
+<area shape="poly" id="edge18_Node000014_Node000005" title=" " alt="" coords="409,186,374,205,356,218,342,234,325,266,316,302,313,338,313,370,309,367,308,338,311,302,320,265,337,231,353,214,371,201,414,184"/>
+<area shape="poly" id="edge19_Node000014_Node000007" title=" " alt="" coords="474,182,489,205,501,231,510,268,514,305,515,369,511,366,509,305,504,269,496,233,484,207,472,187"/>
+<area shape="poly" id="edge20_Node000014_Node000012" title=" " alt="" coords="471,182,483,219,485,240,481,261,469,282,454,300,451,295,465,279,476,259,479,240,478,220,468,187"/>
+<area shape="rect" id="Node000015" href="$alvinfraction_8h.html" title=" " alt="" coords="351,232,466,260"/>
+<area shape="poly" id="edge21_Node000014_Node000015" title=" " alt="" coords="456,183,429,222,426,218,452,187"/>
+<area shape="poly" id="edge22_Node000015_Node000012" title=" " alt="" coords="413,258,421,294,416,292,410,263"/>
+</map>
