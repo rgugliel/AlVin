@@ -1,0 +1,9 @@
+<map id="RationalInteger_AlVin" name="RationalInteger_AlVin">
+<area shape="rect" id="Node000001" title="Find the vectors for rational integers." alt="" coords="5,284,168,311"/>
+<area shape="rect" id="Node000002" href="$class_al_vin.html" title="Main class for AlVin." alt="" coords="59,207,114,234"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="88,248,89,284,84,282,85,252"/>
+<area shape="rect" id="Node000003" href="$class_al_vin_fractions.html" title="This class represents a set of possible fractions x_0^2 / (e,e) We generate series of the type: (x0 +..." alt="" coords="29,106,144,134"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="88,147,89,207,84,206,85,152"/>
+<area shape="rect" id="Node000004" href="$class_algebraic_integer.html" title="Parent class for rational, quadratic and rc7 integers." alt="" coords="22,5,151,33"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="87,46,89,106,84,105,86,51"/>
+</map>

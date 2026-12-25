@@ -1,0 +1,7 @@
+<map id="RationalInteger_VFs" name="RationalInteger_VFs">
+<area shape="rect" id="Node000001" title="Enumerations of fractions." alt="" coords="5,183,158,211"/>
+<area shape="rect" id="Node000002" href="$class_al_vin_fractions.html" title="This class represents a set of possible fractions x_0^2 / (e,e) We generate series of the type: (x0 +..." alt="" coords="24,106,139,134"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="83,147,84,184,79,182,80,151"/>
+<area shape="rect" id="Node000003" href="$class_algebraic_integer.html" title="Parent class for rational, quadratic and rc7 integers." alt="" coords="17,5,146,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="83,46,84,106,79,105,80,51"/>
+</map>

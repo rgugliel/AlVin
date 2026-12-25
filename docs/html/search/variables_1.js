@@ -1,0 +1,8 @@
+var searchData=
+[
+  ['b_0',['b',['../class_quadratic_integer.html#a1556183579ecb45e89bd884fbbe3ab80',1,'QuadraticInteger::b'],['../class_quadratic_integer_big.html#a70bb4a2b8ddd569a81276c30bdc63273',1,'QuadraticIntegerBig::b']]],
+  ['bcomputeinvariantspolyhedron_1',['bComputeInvariantsPolyhedron',['../class_al_vin.html#a487dc9a1c76040ca8a9887b2ae0c6107',1,'AlVin']]],
+  ['bdebug_2',['bDebug',['../class_al_vin.html#a74468e69a0b0eea734533dc70ad90253',1,'AlVin']]],
+  ['bfinished_3',['bFinished',['../class_infinite_n_symetries.html#a9756136d0b084c9dfce224a606ab25cc',1,'InfiniteNSymetries']]],
+  ['bwriteinfo_4',['bWriteInfo',['../class_al_vin.html#a2a4b6259ccdb0e0c43862f71f62a8a60',1,'AlVin']]]
+];

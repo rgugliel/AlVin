@@ -1,0 +1,40 @@
+<map id="alvinfraction.h" name="alvinfraction.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="688,5,804,33"/>
+<area shape="rect" id="Node000002" href="$alvinfractions_8h.html" title=" " alt="" coords="685,81,807,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="748,47,748,82,744,79,745,51"/>
+<area shape="rect" id="Node000003" href="$alvin_8h.html" title=" " alt="" coords="629,165,695,193"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="724,118,677,167,674,163,720,121"/>
+<area shape="rect" id="Node000014" href="$quadraticinteger__alvinfractions_8h.html" title=" " alt="" coords="300,165,536,193"/>
+<area shape="poly" id="edge17_Node000002_Node000014" title=" " alt="" coords="676,114,472,167,470,162,681,112"/>
+<area shape="rect" id="Node000015" href="$rationalinteger__alvinfractions_8h.html" title=" " alt="" coords="719,165,944,193"/>
+<area shape="poly" id="edge19_Node000002_Node000015" title=" " alt="" coords="771,117,821,165,815,165,770,122"/>
+<area shape="rect" id="Node000016" href="$rcyclotomic7integer__alvinfractions_8h.html" title=" " alt="" coords="968,157,1119,201"/>
+<area shape="poly" id="edge21_Node000002_Node000016" title=" " alt="" coords="808,111,970,156,965,157,808,116"/>
+<area shape="rect" id="Node000004" href="$infinitensymetries_8h.html" title=" " alt="" coords="441,258,592,286"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="631,200,539,260,537,255,626,202"/>
+<area shape="rect" id="Node000009" href="$notreflective_8h.html" title=" " alt="" coords="616,258,732,286"/>
+<area shape="poly" id="edge9_Node000003_Node000009" title=" " alt="" coords="667,206,675,259,670,256,664,210"/>
+<area shape="rect" id="Node000011" href="$quadraticinteger__alvin_8h.html" title=" " alt="" coords="238,258,417,286"/>
+<area shape="poly" id="edge12_Node000003_Node000011" title=" " alt="" coords="612,195,377,260,375,255,616,192"/>
+<area shape="rect" id="Node000012" href="$rationalinteger__alvin_8h.html" title=" " alt="" coords="755,258,924,286"/>
+<area shape="poly" id="edge14_Node000003_Node000012" title=" " alt="" coords="702,198,816,257,811,257,701,203"/>
+<area shape="rect" id="Node000013" href="$rcyclotomic7integer__alvin_8h.html" title=" " alt="" coords="961,249,1112,294"/>
+<area shape="poly" id="edge16_Node000003_Node000013" title=" " alt="" coords="701,196,708,199,963,254,958,255,707,204,701,202"/>
+<area shape="rect" id="Node000005" href="$quadraticinteger__infinitensymetries_8h.html" title=" " alt="" coords="33,350,299,378"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="450,292,218,352,216,347,452,287"/>
+<area shape="rect" id="Node000007" href="$rationalinteger__infinitensymetries_8h.html" title=" " alt="" coords="506,350,760,378"/>
+<area shape="poly" id="edge6_Node000004_Node000007" title=" " alt="" coords="546,293,618,350,613,350,545,298"/>
+<area shape="rect" id="Node000008" href="$rcyclotomic7integer__infinitensymetries_8h.html" title=" " alt="" coords="323,342,481,387"/>
+<area shape="poly" id="edge8_Node000004_Node000008" title=" " alt="" coords="491,294,431,344,428,339,486,296"/>
+<area shape="rect" id="Node000006" href="$app_8h.html" title=" " alt="" coords="604,435,661,462"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="256,379,605,440,602,444,255,384"/>
+<area shape="poly" id="edge7_Node000007_Node000006" title=" " alt="" coords="635,392,635,436,631,433,631,396"/>
+<area shape="rect" id="Node000010" href="$rationalinteger__notreflective_8h.html" title=" " alt="" coords="784,350,1002,378"/>
+<area shape="poly" id="edge10_Node000009_Node000010" title=" " alt="" coords="720,289,864,350,858,350,720,295"/>
+<area shape="poly" id="edge11_Node000010_Node000006" title=" " alt="" coords="839,383,662,441,661,435,834,384"/>
+<area shape="poly" id="edge13_Node000011_Node000006" title=" " alt="" coords="220,281,135,293,93,301,56,312,28,326,12,343,8,352,9,361,23,385,34,392,53,399,113,411,284,429,469,439,606,446,601,447,469,445,283,435,112,417,52,404,31,397,19,388,4,363,3,351,7,340,25,322,54,307,91,296,134,287,224,277"/>
+<area shape="poly" id="edge15_Node000012_Node000006" title=" " alt="" coords="910,288,959,305,1002,327,1017,340,1025,355,1026,371,1016,388,990,407,952,421,905,432,852,439,745,448,662,450,662,445,745,442,851,434,904,426,951,416,988,402,1012,385,1020,370,1020,356,1012,343,998,331,957,309,910,293"/>
+<area shape="poly" id="edge18_Node000014_Node000011" title=" " alt="" coords="397,202,342,260,339,255,393,205"/>
+<area shape="poly" id="edge20_Node000015_Node000012" title=" " alt="" coords="835,206,841,259,836,256,832,210"/>
+<area shape="poly" id="edge22_Node000016_Node000013" title=" " alt="" coords="1042,215,1040,251,1036,247,1039,219"/>
+</map>

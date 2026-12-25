@@ -1,0 +1,5 @@
+<map id="AlVinFraction" name="AlVinFraction">
+<area shape="rect" id="Node000001" title="This class represents one fraction x0^2 / (e,e)." alt="" coords="16,151,123,178"/>
+<area shape="rect" id="Node000002" href="$class_algebraic_integer.html" title="Parent class for rational, quadratic and rc7 integers." alt="" coords="5,5,134,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="72,48,72,150,67,150,67,50"/>
+</map>

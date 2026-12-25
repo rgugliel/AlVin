@@ -1,0 +1,50 @@
+<map id="rationalinteger_infinitensymetries.h" name="rationalinteger_infinitensymetries.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="198,5,453,33"/>
+<area shape="rect" id="Node000002" href="$infinitensymetries_8h.html" title=" " alt="" coords="503,81,654,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="370,31,521,75,516,77,371,36"/>
+<area shape="rect" id="Node000020" href="$rationalinteger_8h.html" title=" " alt="" coords="180,81,308,109"/>
+<area shape="poly" id="edge27_Node000001_Node000020" title=" " alt="" coords="309,36,272,72,268,69,312,31"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="504,157,653,201"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="580,107,581,142,576,140,577,112"/>
+<area shape="rect" id="Node000004" href="$alvin_8h.html" title=" " alt="" coords="414,165,479,193"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="555,111,482,159,479,154,560,108"/>
+<area shape="rect" id="Node000018" title=" " alt="" coords="677,165,827,193"/>
+<area shape="poly" id="edge25_Node000002_Node000018" title=" " alt="" coords="607,107,713,158,708,158,606,112"/>
+<area shape="rect" id="Node000019" title=" " alt="" coords="851,165,970,193"/>
+<area shape="poly" id="edge26_Node000002_Node000019" title=" " alt="" coords="639,107,839,154,855,160,850,161,838,159,639,112"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="289,249,373,277"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="426,195,363,242,360,238,430,192"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="34,325,97,353"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="411,181,356,186,283,196,204,216,166,232,131,251,101,280,80,312,75,310,97,277,128,247,164,227,202,211,282,190,356,180,416,179"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="94,476,173,504"/>
+<area shape="poly" id="edge6_Node000004_Node000007" title=" " alt="" coords="411,182,352,186,271,196,182,217,138,232,97,252,63,272,36,293,27,305,22,318,21,334,25,352,41,385,62,416,108,465,103,467,58,419,37,388,20,354,16,334,17,317,22,302,32,289,60,267,95,247,136,227,180,212,270,191,351,181,416,179"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="448,249,517,277"/>
+<area shape="poly" id="edge7_Node000004_Node000008" title=" " alt="" coords="453,191,474,236,468,235,452,196"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="342,476,405,504"/>
+<area shape="poly" id="edge8_Node000004_Node000009" title=" " alt="" coords="471,191,493,199,557,209,629,210,768,202,824,202,846,205,862,211,873,221,877,236,872,255,860,278,816,331,763,374,703,409,640,436,577,457,517,471,420,487,420,482,516,466,576,452,638,431,700,404,760,370,812,327,855,276,867,253,872,236,869,224,860,215,844,210,823,207,769,207,629,216,557,215,491,204,471,196"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="542,249,592,277"/>
+<area shape="poly" id="edge9_Node000004_Node000010" title=" " alt="" coords="466,191,537,240,532,240,466,196"/>
+<area shape="rect" id="Node000011" title=" " alt="" coords="617,249,693,277"/>
+<area shape="poly" id="edge10_Node000004_Node000011" title=" " alt="" coords="474,191,493,199,605,243,600,244,491,204,474,196"/>
+<area shape="rect" id="Node000012" title=" " alt="" coords="717,249,846,277"/>
+<area shape="poly" id="edge11_Node000004_Node000012" title=" " alt="" coords="472,191,493,199,585,221,705,247,699,248,584,227,491,204,472,196"/>
+<area shape="rect" id="Node000013" title=" " alt="" coords="630,476,807,504"/>
+<area shape="poly" id="edge12_Node000004_Node000013" title=" " alt="" coords="471,191,493,199,531,205,580,207,697,207,756,209,810,215,854,227,871,236,885,248,895,262,901,278,902,309,890,341,869,371,842,401,811,427,754,470,752,465,808,423,838,397,865,368,885,338,896,308,896,279,890,265,881,251,868,240,852,232,809,220,756,214,697,212,580,212,530,210,491,204,471,196"/>
+<area shape="rect" id="Node000014" href="$algebraicinteger_8h.html" title=" " alt="" coords="198,401,336,428"/>
+<area shape="poly" id="edge13_Node000004_Node000014" title=" " alt="" coords="441,192,388,279,337,341,291,391,288,387,333,337,383,275,437,195"/>
+<area shape="rect" id="Node000016" href="$alvinfractions_8h.html" title=" " alt="" coords="142,249,264,277"/>
+<area shape="poly" id="edge18_Node000004_Node000016" title=" " alt="" coords="412,193,257,246,255,242,416,190"/>
+<area shape="poly" id="edge14_Node000014_Node000007" title=" " alt="" coords="245,428,171,471,169,466,240,429"/>
+<area shape="poly" id="edge16_Node000014_Node000009" title=" " alt="" coords="287,426,345,468,339,467,285,431"/>
+<area shape="poly" id="edge17_Node000014_Node000013" title=" " alt="" coords="337,424,625,472,620,475,336,430"/>
+<area shape="rect" id="Node000015" title=" " alt="" coords="238,476,296,504"/>
+<area shape="poly" id="edge15_Node000014_Node000015" title=" " alt="" coords="269,427,269,462,264,459,265,431"/>
+<area shape="poly" id="edge19_Node000016_Node000006" title=" " alt="" coords="177,280,105,320,101,315,180,275"/>
+<area shape="poly" id="edge20_Node000016_Node000007" title=" " alt="" coords="192,275,176,300,161,326,150,361,142,398,136,462,131,460,137,397,145,360,156,324,171,297,189,279"/>
+<area shape="poly" id="edge21_Node000016_Node000009" title=" " alt="" coords="244,275,284,294,321,323,343,356,359,393,373,462,368,460,353,395,338,359,317,327,282,299,244,280"/>
+<area shape="poly" id="edge22_Node000016_Node000014" title=" " alt="" coords="240,275,273,294,288,308,300,324,305,340,303,358,288,389,285,386,298,356,299,341,295,326,284,311,270,299,240,280"/>
+<area shape="rect" id="Node000017" href="$alvinfraction_8h.html" title=" " alt="" coords="170,325,286,353"/>
+<area shape="poly" id="edge23_Node000016_Node000017" title=" " alt="" coords="208,275,221,310,216,310,206,280"/>
+<area shape="poly" id="edge24_Node000017_Node000014" title=" " alt="" coords="236,351,255,387,250,386,234,356"/>
+<area shape="poly" id="edge28_Node000020_Node000014" title=" " alt="" coords="215,111,146,151,104,179,65,210,33,244,13,280,9,298,9,316,14,333,25,351,48,368,87,381,184,402,180,405,86,387,46,372,21,354,9,335,4,316,3,297,8,278,29,241,62,207,101,175,143,147,218,107"/>
+</map>

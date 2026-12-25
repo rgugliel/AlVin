@@ -1,0 +1,9 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" href="$class_al_vin_fractions.html" title="This class represents a set of possible fractions x_0^2 / (e,e) We generate series of the type: (x0 +..." alt="" coords="5,57,120,85"/>
+<area shape="rect" id="Node000001" href="$class_quadratic_integer___v_fs.html" title="Enumeration of fractions." alt="" coords="181,5,342,33"/>
+<area shape="poly" id="edge8_Node000000_Node000001" title=" " alt="" coords="133,50,208,32,203,35,134,55"/>
+<area shape="rect" id="Node000002" href="$class_r_cyclotomic7_integer___v_fs.html" title="Enumerations of fractions." alt="" coords="168,57,356,85"/>
+<area shape="poly" id="edge9_Node000000_Node000002" title=" " alt="" coords="135,69,170,70,164,72,136,74"/>
+<area shape="rect" id="Node000003" href="$class_rational_integer___v_fs.html" title="Enumerations of fractions." alt="" coords="186,109,338,137"/>
+<area shape="poly" id="edge10_Node000000_Node000003" title=" " alt="" coords="134,87,208,108,203,109,133,92"/>
+</map>

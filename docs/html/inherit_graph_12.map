@@ -1,0 +1,9 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" href="$class_infinite_n_symetries.html" title="Try to find integral symmetries of the polyhedron which do not have any common fixed point inside the..." alt="" coords="5,83,148,111"/>
+<area shape="rect" id="Node000001" href="$class_quadratic_integer___infinite_n_symetries.html" title="To find integral symmetries of the space." alt="" coords="196,5,378,50"/>
+<area shape="poly" id="edge11_Node000000_Node000001" title=" " alt="" coords="134,75,219,49,215,52,136,80"/>
+<area shape="rect" id="Node000002" href="$class_r_cyclotomic7_integer___infinite_n_symetries.html" title="To find integral symmetries of the space." alt="" coords="208,75,366,119"/>
+<area shape="poly" id="edge12_Node000000_Node000002" title=" " alt="" coords="163,94,210,96,205,98,164,100"/>
+<area shape="rect" id="Node000003" href="$class_rational_integer___infinite_n_symetries.html" title="To find integral symmetries of the space." alt="" coords="200,144,374,189"/>
+<area shape="poly" id="edge13_Node000000_Node000003" title=" " alt="" coords="135,113,219,142,214,144,135,119"/>
+</map>

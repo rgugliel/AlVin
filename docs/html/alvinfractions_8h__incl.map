@@ -1,0 +1,20 @@
+<map id="alvinfractions.h" name="alvinfractions.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="94,5,216,33"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,81,68,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="133,36,72,75,68,71,135,31"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="14,232,94,260"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="152,34,68,219,64,217,147,32"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="401,232,464,260"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="217,31,270,50,321,79,355,111,384,149,423,219,418,217,379,152,351,115,318,83,268,55,217,36"/>
+<area shape="rect" id="Node000005" href="$algebraicinteger_8h.html" title=" " alt="" coords="167,157,306,184"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="158,31,167,68,183,107,213,146,208,146,178,110,162,69,156,36"/>
+<area shape="rect" id="Node000008" href="$alvinfraction_8h.html" title=" " alt="" coords="192,81,308,109"/>
+<area shape="poly" id="edge9_Node000001_Node000008" title=" " alt="" coords="172,31,224,71,219,72,172,36"/>
+<area shape="poly" id="edge5_Node000005_Node000003" title=" " alt="" coords="205,187,101,229,99,224,202,183"/>
+<area shape="poly" id="edge7_Node000005_Node000004" title=" " alt="" coords="272,182,389,227,384,228,271,188"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="118,232,176,260"/>
+<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="223,184,176,225,173,220,218,186"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="200,232,377,260"/>
+<area shape="poly" id="edge8_Node000005_Node000007" title=" " alt="" coords="247,183,273,220,268,219,245,187"/>
+<area shape="poly" id="edge10_Node000008_Node000005" title=" " alt="" coords="249,107,244,143,239,140,246,111"/>
+</map>
